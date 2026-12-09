@@ -1,0 +1,14 @@
+# Build outputs
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.zip
+
+# Local settings
+.vs/
+*.user
+*.suo
+.env
+.env.*
