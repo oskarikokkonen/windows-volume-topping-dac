@@ -1,8 +1,4 @@
-# DX1 II Volume
-
-Windows normally uses your keyboard's volume keys to change the system
-volume. DX1 II Volume lets those keys adjust and mute the TOPPING DX1 II
-directly when it is your default sound output. Might work also on other Topping products, but is not tested
+Overrides the default Windows volume key functionality when a Topping DAC is selected as the default output device to directly control the hardware volume of Topping DACs. Tested on the Topping DX1 II, but may also be compatible with other Topping devices.
 
 ## Build on Windows
 
