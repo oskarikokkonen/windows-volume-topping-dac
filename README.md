@@ -2,7 +2,7 @@
 
 Windows normally uses your keyboard's volume keys to change the system
 volume. DX1 II Volume lets those keys adjust and mute the TOPPING DX1 II
-directly when it is your default sound output.
+directly when it is your default sound output. Might work also on other Topping products, but is not tested
 
 ## Build on Windows
 
